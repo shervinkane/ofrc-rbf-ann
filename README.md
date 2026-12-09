@@ -2,7 +2,7 @@
 
 A Python reimplementation of the radial basis function (RBF) neural network from our paper:
 
-> N. Hajialigol, A. Fattahi, N. Karimi, M. Jamali, **S. Keighobadi**. *Hybridized power-hydrogen generation using various configurations of Brayton-organic flash Rankine cycles fed by a sustainable fuel: Exergy and exergoeconomic analyses with ANN prediction.* **Energy** 290 (2024) 130166. [doi:10.1016/j.energy.2023.130166](https://doi.org/10.1016/j.energy.2023.130166)
+*Hybridized power-hydrogen generation using various configurations of Brayton-organic flash Rankine cycles fed by a sustainable fuel: Exergy and exergoeconomic analyses with ANN prediction.* **Energy** 290 (2024) 130166. [doi:10.1016/j.energy.2023.130166](https://doi.org/10.1016/j.energy.2023.130166)
 
 The paper models a biomass-fired Brayton cycle whose waste heat drives an organic flash Rankine cycle (OFRC) and a PEM electrolyzer. Running the full thermodynamic and exergoeconomic model is slow, so an RBF network is trained as a **surrogate**: from two operating inputs it instantly predicts two performance outputs.
 

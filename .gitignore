@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Trained model files (rebuild them with ofrc_ann.train)
+results/**/models/
+*.joblib
+
+# Scratch runs (keep results/demo and results/paper)
+results/run/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
